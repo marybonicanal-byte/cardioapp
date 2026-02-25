@@ -1,0 +1,288 @@
+/* App.css */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body, html, #root {
+  height: 100%;
+  width: 100%;
+  background-color: #fde2e6;
+  overflow-x: hidden;
+}
+
+/* Container principal */
+.app-container {
+  max-width: 1200px;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  margin: 0 auto;
+}
+
+/* Título */
+.title {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.digital {
+  background-image: linear-gradient(90deg, #f8c8d4, #bda0ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Estatísticas */
+.module-stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background-color: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  min-width: 140px;
+}
+
+.stat-card h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.stat-card p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Ícone de perfil */
+.profile-icon {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Container de módulos */
+.modules-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 40px;
+}
+
+.module-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  width: 220px;
+  min-height: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.module-card h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* Lista de etapas */
+.module-steps {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.module-steps li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.circle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #ccc;
+  margin-right: 10px;
+}
+
+.circle.completed {
+  background-color: #4caf50;
+}
+
+/* Botão iniciar */
+.start-button {
+  background-color: #000;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.start-button:hover {
+  background-color: #333;
+}
+
+/* Telas internas */
+.pretest-container,
+.posttest-container,
+.module-content {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.pretest-container h2,
+.posttest-container h2,
+.module-content h2 {
+  margin-bottom: 20px;
+}
+
+/* Botões V/F */
+.pretest-container button,
+.posttest-container button {
+  background-color: #f8c8d4;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.pretest-container button:hover,
+.posttest-container button:hover {
+  background-color: #f1a0b8;
+}
+
+/* Botões principais */
+.pretest-container button:last-child,
+.posttest-container button:last-child,
+.module-content button {
+  margin-top: 20px;
+  background-color: #000;
+  color: white;
+}
+
+/* ===================== */
+/* LOGIN MODAL CORRIGIDO */
+/* ===================== */
+
+.login-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 1000;
+}
+
+.login-modal-content {
+  position: relative;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.login-modal-content h2 {
+  margin-bottom: 20px;
+}
+
+.login-modal-content input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-modal-content button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #000;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-modal-content button:hover {
+  background-color: #333;
+}
+
+/* X discreto dentro da caixa */
+.close-modal {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+
+  background: transparent;
+  border: none;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  width: auto;
+  height: auto;
+  padding: 0;
+
+  color: #666;
+  cursor: pointer;
+}
+
+.close-modal:hover {
+  color: black;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .modules-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .module-card {
+    width: 80%;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .profile-icon {
+    top: 10px;
+    right: 10px;
+  }
+}
