@@ -33,8 +33,10 @@ body, html, #root {
 
 .digital {
   background-image: linear-gradient(90deg, #f8c8d4, #bda0ff);
-  -webkit-background-clip: text;
+  background-clip: text;              /* versão padrão */
+  -webkit-background-clip: text;      /* Safari/Chrome */
   -webkit-text-fill-color: transparent;
+  color: transparent;                 /* fallback */
 }
 
 /* Estatísticas */
